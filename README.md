@@ -15,3 +15,7 @@ Menyradsapp för macOS som håller datorn vaken medan skärmen är släckt, så 
 ```
 
 Ikonen görs av `assets/icon-source.webp` med `swift scripts/make-icon.swift`.
+
+## Licens
+
+MIT, se [LICENSE](LICENSE).
